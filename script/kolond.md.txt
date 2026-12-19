@@ -1,0 +1,5 @@
+cd ~/storage/downloads
+unzip -o kolond.zip
+cd kolond
+bash install.sh
+kolond
